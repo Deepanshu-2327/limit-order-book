@@ -1,0 +1,522 @@
+{
+  "machine": {
+    "python": "3.13.18",
+    "cpu": "x86_64"
+  },
+  "scaling": {
+    "queue": {
+      "avl": [
+        {
+          "n": 1000,
+          "add_us_per_order": 4.87298699999883,
+          "sweep_us_per_order": 2.7991030000009687,
+          "tree_height": 10
+        },
+        {
+          "n": 2000,
+          "add_us_per_order": 6.107606000000487,
+          "sweep_us_per_order": 3.087365499993666,
+          "tree_height": 11
+        },
+        {
+          "n": 5000,
+          "add_us_per_order": 5.661297599999671,
+          "sweep_us_per_order": 3.7366952000013494,
+          "tree_height": 13
+        },
+        {
+          "n": 10000,
+          "add_us_per_order": 6.08056519999991,
+          "sweep_us_per_order": 3.73852710000051,
+          "tree_height": 14
+        },
+        {
+          "n": 20000,
+          "add_us_per_order": 6.536773199999857,
+          "sweep_us_per_order": 4.073230750000789,
+          "tree_height": 15
+        },
+        {
+          "n": 50000,
+          "add_us_per_order": 7.25055148000024,
+          "sweep_us_per_order": 4.625012219999576,
+          "tree_height": 16
+        },
+        {
+          "n": 100000,
+          "add_us_per_order": 9.391795319999972,
+          "sweep_us_per_order": 4.69638792000012,
+          "tree_height": 17
+        }
+      ],
+      "btree": [
+        {
+          "n": 1000,
+          "add_us_per_order": 3.318337000024485,
+          "sweep_us_per_order": 2.320344999986901,
+          "tree_height": 3
+        },
+        {
+          "n": 2000,
+          "add_us_per_order": 3.5904820000070004,
+          "sweep_us_per_order": 2.8602655000042887,
+          "tree_height": 3
+        },
+        {
+          "n": 5000,
+          "add_us_per_order": 5.375818000004529,
+          "sweep_us_per_order": 4.259628399995563,
+          "tree_height": 3
+        },
+        {
+          "n": 10000,
+          "add_us_per_order": 5.515848199999596,
+          "sweep_us_per_order": 4.550260900001035,
+          "tree_height": 4
+        },
+        {
+          "n": 20000,
+          "add_us_per_order": 6.3154263000001265,
+          "sweep_us_per_order": 5.102637250000441,
+          "tree_height": 4
+        },
+        {
+          "n": 50000,
+          "add_us_per_order": 6.195019399999637,
+          "sweep_us_per_order": 4.9476363600001605,
+          "tree_height": 4
+        },
+        {
+          "n": 100000,
+          "add_us_per_order": 6.65782035999996,
+          "sweep_us_per_order": 4.775909979999824,
+          "tree_height": 4
+        }
+      ],
+      "bst": [
+        {
+          "n": 1000,
+          "add_us_per_order": 97.80480899999588,
+          "sweep_us_per_order": 0.9221260000060738,
+          "tree_height": 1000
+        },
+        {
+          "n": 2000,
+          "add_us_per_order": 199.5593274999976,
+          "sweep_us_per_order": 0.9597680000013042,
+          "tree_height": 2000
+        },
+        {
+          "n": 5000,
+          "add_us_per_order": 551.2252925999974,
+          "sweep_us_per_order": 0.8328247999997984,
+          "tree_height": 5000
+        },
+        {
+          "n": 10000,
+          "add_us_per_order": 1111.0239910000018,
+          "sweep_us_per_order": 0.8232778000007102,
+          "tree_height": 10000
+        },
+        {
+          "n": 20000,
+          "add_us_per_order": 2235.8042768500013,
+          "sweep_us_per_order": 1.1012598000007756,
+          "tree_height": 20000
+        }
+      ]
+    },
+    "ladder": {
+      "avl": [
+        {
+          "n": 1000,
+          "add_us_per_order": 6.449922000001607,
+          "sweep_us_per_order": 4.448629999956211,
+          "tree_height": 10
+        },
+        {
+          "n": 2000,
+          "add_us_per_order": 7.083705999974654,
+          "sweep_us_per_order": 4.822832999991533,
+          "tree_height": 11
+        },
+        {
+          "n": 5000,
+          "add_us_per_order": 7.465520000005199,
+          "sweep_us_per_order": 5.390937199990731,
+          "tree_height": 13
+        },
+        {
+          "n": 10000,
+          "add_us_per_order": 7.375868300005095,
+          "sweep_us_per_order": 4.391175000000658,
+          "tree_height": 14
+        },
+        {
+          "n": 20000,
+          "add_us_per_order": 7.9804803499996515,
+          "sweep_us_per_order": 4.698038650002445,
+          "tree_height": 15
+        },
+        {
+          "n": 50000,
+          "add_us_per_order": 9.823674840000649,
+          "sweep_us_per_order": 4.996323159999747,
+          "tree_height": 16
+        },
+        {
+          "n": 100000,
+          "add_us_per_order": 9.03195874000005,
+          "sweep_us_per_order": 5.998996060000081,
+          "tree_height": 17
+        }
+      ],
+      "btree": [
+        {
+          "n": 1000,
+          "add_us_per_order": 3.807422000022598,
+          "sweep_us_per_order": 4.2247779999797785,
+          "tree_height": 3
+        },
+        {
+          "n": 2000,
+          "add_us_per_order": 3.91416900001218,
+          "sweep_us_per_order": 3.371268500018232,
+          "tree_height": 3
+        },
+        {
+          "n": 5000,
+          "add_us_per_order": 4.272118000005776,
+          "sweep_us_per_order": 3.772457000002305,
+          "tree_height": 3
+        },
+        {
+          "n": 10000,
+          "add_us_per_order": 4.9388041999975485,
+          "sweep_us_per_order": 4.081378399996538,
+          "tree_height": 4
+        },
+        {
+          "n": 20000,
+          "add_us_per_order": 5.744002049999608,
+          "sweep_us_per_order": 4.455031000000531,
+          "tree_height": 4
+        },
+        {
+          "n": 50000,
+          "add_us_per_order": 6.524576920000982,
+          "sweep_us_per_order": 4.847025599999597,
+          "tree_height": 4
+        },
+        {
+          "n": 100000,
+          "add_us_per_order": 8.591918810000152,
+          "sweep_us_per_order": 5.080644630000393,
+          "tree_height": 4
+        }
+      ],
+      "bst": [
+        {
+          "n": 1000,
+          "add_us_per_order": 98.63997500002597,
+          "sweep_us_per_order": 86.40129700000898,
+          "tree_height": 1000
+        },
+        {
+          "n": 2000,
+          "add_us_per_order": 201.73703000000387,
+          "sweep_us_per_order": 172.68114949999358,
+          "tree_height": 2000
+        },
+        {
+          "n": 5000,
+          "add_us_per_order": 508.8230569999951,
+          "sweep_us_per_order": 482.9817081999977,
+          "tree_height": 5000
+        },
+        {
+          "n": 10000,
+          "add_us_per_order": 1154.3612414999984,
+          "sweep_us_per_order": 972.9747748000023,
+          "tree_height": 10000
+        },
+        {
+          "n": 20000,
+          "add_us_per_order": 2306.9531527500003,
+          "sweep_us_per_order": 1935.4064428000015,
+          "tree_height": 20000
+        }
+      ]
+    }
+  },
+  "mixed": {
+    "balanced": {
+      "avl": {
+        "ops": 286452,
+        "seconds": 1.51,
+        "ops_per_sec": 189088,
+        "trades": 185033,
+        "resting_orders": 7161,
+        "price_levels": 342,
+        "p50_us": 4.86,
+        "p99_us": 21.1,
+        "max_us": 22254.9,
+        "per_op": {
+          "market": {
+            "count": 20953,
+            "p50_us": 11.29,
+            "p99_us": 35.16
+          },
+          "limit": {
+            "count": 180280,
+            "p50_us": 5.38,
+            "p99_us": 15.55
+          },
+          "cancel": {
+            "count": 74824,
+            "p50_us": 0.36,
+            "p99_us": 7.29
+          },
+          "volume": {
+            "count": 8957,
+            "p50_us": 1.63,
+            "p99_us": 3.25
+          },
+          "modify": {
+            "count": 1438,
+            "p50_us": 7.06,
+            "p99_us": 21.25
+          }
+        },
+        "max_time_tree_height": 7,
+        "max_queue_length": 99,
+        "price_tree_heights": [
+          9,
+          8
+        ]
+      },
+      "btree": {
+        "ops": 286452,
+        "seconds": 1.17,
+        "ops_per_sec": 245275,
+        "trades": 185033,
+        "resting_orders": 7161,
+        "price_levels": 342,
+        "p50_us": 3.37,
+        "p99_us": 17.25,
+        "max_us": 28122.7,
+        "per_op": {
+          "market": {
+            "count": 20953,
+            "p50_us": 9.03,
+            "p99_us": 30.06
+          },
+          "limit": {
+            "count": 180280,
+            "p50_us": 3.59,
+            "p99_us": 11.91
+          },
+          "cancel": {
+            "count": 74824,
+            "p50_us": 0.33,
+            "p99_us": 5.46
+          },
+          "volume": {
+            "count": 8957,
+            "p50_us": 2.51,
+            "p99_us": 4.38
+          },
+          "modify": {
+            "count": 1438,
+            "p50_us": 5.26,
+            "p99_us": 13.35
+          }
+        },
+        "max_time_tree_height": 2,
+        "max_queue_length": 99,
+        "price_tree_heights": [
+          2,
+          2
+        ]
+      },
+      "bst": {
+        "ops": 286452,
+        "seconds": 2.18,
+        "ops_per_sec": 131330,
+        "trades": 185033,
+        "resting_orders": 7161,
+        "price_levels": 342,
+        "p50_us": 6.72,
+        "p99_us": 30.18,
+        "max_us": 28931.8,
+        "per_op": {
+          "market": {
+            "count": 20953,
+            "p50_us": 10.94,
+            "p99_us": 47.3
+          },
+          "limit": {
+            "count": 180280,
+            "p50_us": 8.03,
+            "p99_us": 28.62
+          },
+          "cancel": {
+            "count": 74824,
+            "p50_us": 0.35,
+            "p99_us": 14.24
+          },
+          "volume": {
+            "count": 8957,
+            "p50_us": 2.37,
+            "p99_us": 6.72
+          },
+          "modify": {
+            "count": 1438,
+            "p50_us": 11.54,
+            "p99_us": 46.62
+          }
+        },
+        "max_time_tree_height": 99,
+        "max_queue_length": 99,
+        "price_tree_heights": [
+          39,
+          23
+        ]
+      }
+    },
+    "deep": {
+      "avl": {
+        "ops": 287477,
+        "seconds": 1.77,
+        "ops_per_sec": 161986,
+        "trades": 193716,
+        "resting_orders": 18130,
+        "price_levels": 476,
+        "p50_us": 5.5,
+        "p99_us": 20.87,
+        "max_us": 32475.2,
+        "per_op": {
+          "volume": {
+            "count": 29956,
+            "p50_us": 1.52,
+            "p99_us": 3.07
+          },
+          "limit": {
+            "count": 210219,
+            "p50_us": 5.91,
+            "p99_us": 19.36
+          },
+          "cancel": {
+            "count": 35943,
+            "p50_us": 0.5,
+            "p99_us": 10.19
+          },
+          "market": {
+            "count": 8965,
+            "p50_us": 11.82,
+            "p99_us": 36.55
+          },
+          "modify": {
+            "count": 2394,
+            "p50_us": 8.47,
+            "p99_us": 29.64
+          }
+        },
+        "max_time_tree_height": 9,
+        "max_queue_length": 265,
+        "price_tree_heights": [
+          10,
+          9
+        ]
+      },
+      "btree": {
+        "ops": 287477,
+        "seconds": 1.36,
+        "ops_per_sec": 211099,
+        "trades": 193716,
+        "resting_orders": 18130,
+        "price_levels": 476,
+        "p50_us": 3.73,
+        "p99_us": 16.43,
+        "max_us": 28193.1,
+        "per_op": {
+          "volume": {
+            "count": 29956,
+            "p50_us": 2.26,
+            "p99_us": 4.07
+          },
+          "limit": {
+            "count": 210219,
+            "p50_us": 3.95,
+            "p99_us": 14.3
+          },
+          "cancel": {
+            "count": 35943,
+            "p50_us": 0.46,
+            "p99_us": 8.62
+          },
+          "market": {
+            "count": 8965,
+            "p50_us": 9.61,
+            "p99_us": 30.22
+          },
+          "modify": {
+            "count": 2394,
+            "p50_us": 6.12,
+            "p99_us": 19.99
+          }
+        },
+        "max_time_tree_height": 2,
+        "max_queue_length": 265,
+        "price_tree_heights": [
+          2,
+          2
+        ]
+      },
+      "bst": {
+        "ops": 287477,
+        "seconds": 3.15,
+        "ops_per_sec": 91327,
+        "trades": 193716,
+        "resting_orders": 18130,
+        "price_levels": 476,
+        "p50_us": 8.19,
+        "p99_us": 47.61,
+        "max_us": 29506.0,
+        "per_op": {
+          "volume": {
+            "count": 29956,
+            "p50_us": 2.46,
+            "p99_us": 7.75
+          },
+          "limit": {
+            "count": 210219,
+            "p50_us": 9.7,
+            "p99_us": 47.96
+          },
+          "cancel": {
+            "count": 35943,
+            "p50_us": 0.55,
+            "p99_us": 38.87
+          },
+          "market": {
+            "count": 8965,
+            "p50_us": 12.02,
+            "p99_us": 49.83
+          },
+          "modify": {
+            "count": 2394,
+            "p50_us": 19.77,
+            "p99_us": 135.4
+          }
+        },
+        "max_time_tree_height": 265,
+        "max_queue_length": 265,
+        "price_tree_heights": [
+          37,
+          35
+        ]
+      }
+    }
+  }
+}

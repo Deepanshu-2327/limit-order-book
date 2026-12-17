@@ -1,0 +1,30 @@
+{
+  "avl": {
+    "ops": 1002265,
+    "trades": 471515,
+    "streams": 215,
+    "seconds": 12.0,
+    "mismatches": 0
+  },
+  "btree": {
+    "ops": 1002265,
+    "trades": 471515,
+    "streams": 215,
+    "seconds": 13.2,
+    "mismatches": 0
+  },
+  "btree4": {
+    "ops": 1002265,
+    "trades": 471515,
+    "streams": 215,
+    "seconds": 11.6,
+    "mismatches": 0
+  },
+  "bst": {
+    "ops": 1002265,
+    "trades": 471515,
+    "streams": 215,
+    "seconds": 12.0,
+    "mismatches": 0
+  }
+}

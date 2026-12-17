@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lob"
+version = "1.0.0"
+description = "Limit order book matching engine on nested augmented balanced trees"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Deepanshu Yadav"}]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib"]
+
+[tool.setuptools]
+packages = ["lob"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
